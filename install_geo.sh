@@ -143,6 +143,7 @@ brew install gist
 brew install pandoc
 brew install csvkit
 brew install rmtrash
+brew install pg_top
 
 #wget -O ~/bin/pgconman.py https://raw.githubusercontent.com/perrygeo/pgconman/master/pgconman.py
 

@@ -58,6 +58,7 @@ brew install tree
 # from https://github.com/cds-snc/laptop/blob/master/Brewfile
 brew install node
 brew install hub
+brew install golang
 
 brew install --cask iterm2
 brew install --cask the-unarchiver

@@ -39,7 +39,7 @@ brew install wget
 brew install gnupg
 
 # direnv can be useful
-# brew install direnv
+brew install direnv
 
 # Install more recent versions of some macOS tools.
 brew install grep

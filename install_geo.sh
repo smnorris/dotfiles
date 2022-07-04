@@ -20,7 +20,7 @@ createdb postgis
 # set the password (rather than interactively with the createuser -P option)
 psql -U $USER -c "alter user postgres with password 'postgres';"
 
-# install postgis *after* installing gdal2
+# install postgis *after* installing gdal
 brew install postgis
 
 # enable postgis

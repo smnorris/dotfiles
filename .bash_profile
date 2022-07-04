@@ -53,8 +53,9 @@ complete -W "NSGlobalDomain" defaults;
 complete -o "nospace" -W "Contacts Calendar Dock Finder Mail Safari iTunes SystemUIServer Terminal Twitter" killall;
 
 # use direnv
-# eval "$(direnv hook bash)"
+eval "$(direnv hook bash)"
 
 # source oc bash completion
 # UPDATE - not currently available on M1
 #source ~/bin/oc_bash_completion
+

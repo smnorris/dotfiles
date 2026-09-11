@@ -47,7 +47,7 @@ export BASH_SILENCE_DEPRECATION_WARNING=1;
 export PROJ_LIB=/opt/homebrew/share/proj
 
 # postgres
-export PGDATA=/opt/homebrew/var/postgres
+export PGDATA=/opt/homebrew/var/postgresl@17
 export PGHOST=localhost
 export PGPORT=5432
 export PGDATABASE=postgis
@@ -70,3 +70,4 @@ export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || pr
 export GOPATH=$HOME/go
 export GOROOT="$(brew --prefix golang)/libexec"
 export PATH="$PATH:${GOPATH}/bin:${GOROOT}/bin"
+export PATH="/Users/snorris/.duckdb/cli/latest":$PATH

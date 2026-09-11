@@ -71,5 +71,11 @@ brew install --cask visual-studio-code
 brew install --cask docker
 
 
+# macfuse / sshfs - edit remote files in sublime
+# (use requires restart, hold on switch, allow kernel extensions in boot menu, then allow ben fliescher extensions in security, reboot)
+# see .aliases for use (mount-<host>, unmount-<host>)
+brew install --cask macfuse
+brew install gromgit/fuse/sshfs-mac
+
 # Remove outdated versions from the cellar.
 brew cleanup

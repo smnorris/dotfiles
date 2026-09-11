@@ -12,4 +12,5 @@ PATH=$(brew --prefix)/opt/ruby/bin:$PATH
 PATH=$(brew --prefix)/opt/coreutils/libexec/gnubin:$PATH
 PATH=~/bin:$PATH
 PATH=$(brew --prefix)/opt/python/libexec/bin:$PATH
+PATH=/Users/snorris/.local/bin:$PATH
 export PATH

@@ -59,3 +59,5 @@ eval "$(direnv hook bash)"
 # UPDATE - not currently available on M1
 #source ~/bin/oc_bash_completion
 
+
+. "$HOME/.cargo/env"

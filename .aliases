@@ -152,3 +152,12 @@ alias conda-activate='source $HOME/miniconda3/bin/activate'
 alias ca='conda-activate'
 
 alias qgis='open -n /Applications/QGIS.app'
+
+
+alias list='ogr2ogr -f CSV -nlt NONE /vsistdout/'
+
+#alias psql='echo $DATABASE_URL && psql $DATABASE_URL'
+alias pg='echo $DATABASE_URL && psql $DATABASE_URL'
+
+alias psql=psql-17
+

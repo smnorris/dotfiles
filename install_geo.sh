@@ -56,9 +56,36 @@ wal_buffers = 16MB
 shared_buffers = 8GB
 EOF
 
-# Edit /opt/homebrew/var/postgres/postgresql.conf to read and load pgtune.conf
 
-cat << EOF >> /opt/homebrew/var/postgres/postgresql.conf
+# DB Version: 17
+# OS Type: mac
+# DB Type: mixed
+# Total Memory (RAM): 96 GB
+# CPUs num: 28
+# Connections num: 100
+# Data Storage: ssd
+cat << EOF > pgtune.conf
+max_connections = 100
+shared_buffers = 24GB
+effective_cache_size = 72GB
+maintenance_work_mem = 2GB
+checkpoint_completion_target = 0.9
+wal_buffers = 16MB
+default_statistics_target = 100
+random_page_cost = 1.1
+work_mem = 96MB
+huge_pages = try
+min_wal_size = 1GB
+max_wal_size = 4GB
+max_worker_processes = 28
+max_parallel_workers_per_gather = 4
+max_parallel_workers = 28
+max_parallel_maintenance_workers = 4
+EOF
+
+# Edit /opt/homebrew/var/postgres/postgresql.conf to read and load pgtune.conf
+cd $PGDATA
+cat << EOF >> postgresql.conf
 # Include custom settings:
 include = 'pgtune.conf'
 EOF
@@ -79,7 +106,7 @@ kern.maxproc=2048
 EOF
 
 # restart the db for setting changes to take effect
-brew services restart postgres
+brew services restart postgresql@17
 
 # for dumping postgres queries to csv
 brew install psql2csv
@@ -139,6 +166,8 @@ brew install --cask docker
 # -----------------------------
 # Misc
 # -----------------------------
+brew install flother/taps/spreet  # sprite sheets for gl
+
 brew install gist
 brew install pandoc
 brew install csvkit

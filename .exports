@@ -47,7 +47,7 @@ export BASH_SILENCE_DEPRECATION_WARNING=1;
 export PROJ_LIB=/opt/homebrew/share/proj
 
 # postgres
-export PGDATA=/opt/homebrew/var/postgresl@17
+export PGDATA="$HOME/pgdata/var-18"
 export PGHOST=localhost
 export PGPORT=5432
 export PGDATABASE=postgis

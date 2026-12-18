@@ -4,6 +4,7 @@ PATH=$PATH:$GOPATH/bin
 
 # Set $PATH
 PATH=/usr/bin:$PATH
+
 PATH=$(brew --prefix)/bin:$PATH
 PATH=/usr/sbin:$PATH
 PATH=/sbin:$PATH
@@ -12,5 +13,6 @@ PATH=$(brew --prefix)/opt/coreutils/libexec/gnubin:$PATH
 PATH=~/bin:$PATH
 PATH=$(brew --prefix)/opt/python/libexec/bin:$PATH
 PATH=/Users/snorris/.local/bin:$PATH
+PATH="/Applications/Postgres.app/Contents/Versions/18/bin:$PATH"
 PATH="/opt/homebrew/opt/curl/bin:$PATH"
 export PATH

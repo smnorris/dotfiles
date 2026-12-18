@@ -70,12 +70,25 @@ brew install --cask visual-studio-code
 # brew install --cask dropbox -- use beta with m1 support for now
 brew install --cask docker
 
-
 # macfuse / sshfs - edit remote files in sublime
 # (use requires restart, hold on switch, allow kernel extensions in boot menu, then allow ben fliescher extensions in security, reboot)
 # see .aliases for use (mount-<host>, unmount-<host>)
 brew install --cask macfuse
 brew install gromgit/fuse/sshfs-mac
+
+# gdal!
+brew install gdal
+brew install flother/taps/spreet  # sprite sheets for gl
+
+# other useful tools
+brew install pandoc
+brew install csvkit
+brew install rmtrash
+brew install pg_top
+
+brew install nvm
+npm install -g http-server
+npm install -g tj/serve
 
 # Remove outdated versions from the cellar.
 brew cleanup

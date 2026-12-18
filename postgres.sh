@@ -20,9 +20,9 @@ ln -sfn "$HOME/Library/Application Support/Postgres" ~/pgdata
 cat << EOF > "$PGDATA/pgtune.conf"
 max_connections = 100
 shared_buffers = 24GB
-effective_cache_size = 72GB
-maintenance_work_mem = 2GB
-work_mem = 96MB
+effective_cache_size = 64GB
+maintenance_work_mem = 4GB
+work_mem = 256MB
 wal_buffers = 16MB
 min_wal_size = 4GB
 max_wal_size = 16GB
@@ -30,8 +30,10 @@ checkpoint_completion_target = 0.9
 random_page_cost = 1.1
 max_worker_processes = 28
 max_parallel_workers = 28
-max_parallel_workers_per_gather = 4
+max_parallel_workers_per_gather = 8
 max_parallel_maintenance_workers = 4
+io_workers = 8
+jit = off
 log_min_duration_statement = 2000
 EOF
 echo "include = 'pgtune.conf'" >> "$PGDATA/postgresql.conf"

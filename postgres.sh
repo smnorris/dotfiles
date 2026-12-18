@@ -51,6 +51,10 @@ echo "include = 'pgtune.conf'" >> "$PGDATA/postgresql.conf"
 "$PGBIN/psql" -U postgres -d postgis -c "CREATE EXTENSION postgis;"
 "$PGBIN/pg_ctl" -D "$PGDATA" -w stop
 
+# run weekly backups (edit bin/pg-backup first to name dbs and target)
+cp launchd/ca.smnorris.pg-backup.plist ~/Library/LaunchAgents/
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/ca.smnorris.pg-backup.plist
+
 # Manual step: open Postgres.app, add a server for version $PGVER using the
 # data directory above, start it, and turn on start-at-login if wanted.
 open -a Postgres

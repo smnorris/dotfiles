@@ -35,6 +35,10 @@ max_parallel_maintenance_workers = 4
 io_workers = 8
 jit = off
 log_min_duration_statement = 2000
+log_lock_waits = on
+shared_preload_libraries = 'pg_stat_statements'
+# uncomment to accept network connections (also needs a pg_hba.conf entry)
+#listen_addresses = '*'
 EOF
 echo "include = 'pgtune.conf'" >> "$PGDATA/postgresql.conf"
 
